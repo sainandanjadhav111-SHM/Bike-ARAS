@@ -1,0 +1,31 @@
+# Node / React Native / Expo
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+npm-debug.*
+*.log
+
+# Native build outputs
+android/app/build/
+ios/build/
+*.apk
+*.ipa
+*.aab
+
+# Arduino build artifacts
+*.hex
+build/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment/secrets — NEVER commit real keys
+.env
+*.keystore
+google-services.json
+GoogleService-Info.plist
